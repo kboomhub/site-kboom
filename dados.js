@@ -128,20 +128,20 @@ const TEXTOS = {
 
 // ===== INSCRIÇÕES (links dos formulários do Google) =====
 // Para adicionar: copie um bloco { ... }, cole abaixo (com vírgula no final) e troque os textos.
-// Para remover: apague o bloco inteiro. Sem nenhum bloco, aparece "abrem em breve".
+// Para remover: apague o bloco inteiro. Sem nenhum bloco, a aba Inscricoes some do site.
 // status: "Abertas" ou "Encerradas" (se for Encerradas, o botão some).
 const INSCRICOES = [
-  {
-    nome: "Concurso K-pop Cover Dance — OMAKE 2026",
-    descricao: "20 de dezembro às 17h30 · Parque Dom Bosco, Rua José Gall, 75 · Itajaí/SC",
-    dia: "20",
-    mes: "Dez",
-    data: "2026-12-20",   // dia do evento (aparece "Adicionar à agenda")
-    hora: "17:30",        // opcional
-    local: "Parque Dom Bosco, Rua José Gall, 75 - Itajaí/SC",
-    // ate: "2026-12-10",   // opcional: último dia das inscrições. Depois dele fecha sozinho.
-    status: "Abertas",
-    link: "https://docs.google.com/forms/d/e/1FAIpQLSfIibRn09ZeLt7Phz3RAiayqtbjTt9Jlob_oVFHSxsEJECRMA/viewform"
-  },
+  // {
+  //   nome: "Concurso K-pop Cover Dance — OMAKE 2026",
+  //   descricao: "20 de dezembro às 17h30 · Parque Dom Bosco, Rua José Gall, 75 · Itajaí/SC",
+  //   dia: "20",
+  //   mes: "Dez",
+  //   data: "2026-12-20",   // dia do evento (aparece "Adicionar à agenda")
+  //   hora: "17:30",        // opcional
+  //   local: "Parque Dom Bosco, Rua José Gall, 75 - Itajaí/SC",
+  //   // ate: "2026-12-10",   // opcional: último dia das inscrições. Depois dele fecha sozinho.
+  //   status: "Abertas",
+  //   link: "https://docs.google.com/forms/d/e/1FAIpQLSfIibRn09ZeLt7Phz3RAiayqtbjTt9Jlob_oVFHSxsEJECRMA/viewform"
+  // },
   // Para adicionar outra inscrição (dia e mes aparecem na faixa colorida, como nos eventos), copie o bloco acima, cole aqui e troque os textos.
 ];

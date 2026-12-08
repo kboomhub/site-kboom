@@ -127,6 +127,7 @@ h2{font:400 clamp(1.35rem,4.2vw,2.6rem)/1.35 var(--titulo);margin:0 0 .5em;overf
 /* eventos */
 #eventos{position:relative;overflow:hidden;background:var(--preto);color:var(--bege);--pt:rgba(91,49,255,.45)}
 #inscricoes{background:var(--vl);color:var(--preto);position:relative;overflow:hidden}
+#inscricoes[hidden],#nav-inscricoes[hidden]{display:none}
 #inscricoes h2{color:var(--preto)}
 #inscricoes .ev{border-color:var(--preto);box-shadow:6px 6px 0 var(--preto)}
 #inscricoes .data{background:var(--verm)}
@@ -229,7 +230,7 @@ footer .logo{width:140px;color:var(--rosa)}
 <body>
 <header>
   <a href="#inicio" aria-label="Kboom, início"><span class="logo" role="img" aria-label="Kboom"></span></a>
-  <nav aria-label="Principal"><a href="#eventos">Eventos</a><a href="#inscricoes">Inscrições</a><a href="#galeria">Galeria</a><a href="#videos" id="nav-videos" hidden>Vídeos</a><a href="#quem">Quem somos</a></nav>
+  <nav aria-label="Principal"><a href="#eventos">Eventos</a><a href="#inscricoes" id="nav-inscricoes">Inscrições</a><a href="#galeria">Galeria</a><a href="#videos" id="nav-videos" hidden>Vídeos</a><a href="#quem">Quem somos</a></nav>
 </header>
 <main>
 <section id="inicio">
@@ -380,6 +381,7 @@ $("#lista").innerHTML = PROX.length ? PROX.map(e => {
   </article>`; }).join("") : `<p class="vazio">Nenhum evento marcado por enquanto. Volte logo, a gente avisa por aqui.</p>`;
 
 
+if (typeof INSCRICOES === "undefined" || !INSCRICOES.length) { $("#inscricoes").hidden = true; $("#nav-inscricoes").hidden = true; }
 $("#inscr").innerHTML = (typeof INSCRICOES !== "undefined" && INSCRICOES.length) ? INSCRICOES.map(f => {
   const fechada = /esgot|encerr/i.test(f.status || "") || (f.ate && dias(f.ate) < 0);
   const aberta = !fechada;
