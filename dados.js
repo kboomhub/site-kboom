@@ -48,6 +48,16 @@ const EVENTOS = [
 //   },
 const ALBUNS = [
   {
+    nome: "OMAKE DE NATAL",
+    creditos: "Andressa, Kai e Gabi",
+    data: "Dez 2026",
+    pasta: "fotos/omake-natal",
+    capa: 63,
+    ajuste_capa: "contain",
+    ajuste: "contain", cor: "#c32337",
+    fotos: Array.from({ length: 262 }, (_, i) => `omake-natal-${String(i + 1).padStart(3, "0")}.jpg`)
+  },
+  {
     nome: "ALL-K PARTY: LEVEL UP",
     creditos: "Simas Gallery",
     data: "Nov 2026",
