@@ -52,7 +52,7 @@ const ALBUNS = [
     creditos: "Andressa, Kai e Gabi",
     data: "Dez 2026",
     pasta: "fotos/omake-natal",
-    capa: 63,
+    capa: 198,
     ajuste_capa: "contain",
     ajuste: "contain", cor: "#c32337",
     fotos: Array.from({ length: 262 }, (_, i) => `omake-natal-${String(i + 1).padStart(3, "0")}.jpg`)
@@ -129,7 +129,7 @@ const TEXTOS = {
   inscricoes_intro: "Garanta sua vaga: é só clicar e preencher o formulário.",
 
   torcida_titulo: "Todo fandom cabe aqui",
-  torcida_texto: "Qual é o seu lightstick?",
+  torcida_texto: "Qual é o seu?",
 
   quem_titulo: "Quem somos",
   quem_p1: "O Kboom é um hub feito de fã pra fã. Nasceu pra juntar quem vive K-pop e cultura pop na cena de Itajaí e região.",
