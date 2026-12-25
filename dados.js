@@ -55,7 +55,7 @@ const ALBUNS = [
     capa: 198,
     ajuste_capa: "contain",
     ajuste: "contain", cor: "#c32337",
-    fotos: Array.from({ length: 262 }, (_, i) => `omake-natal-${String(i + 1).padStart(3, "0")}.jpg`)
+    fotos: Array.from({ length: 311 }, (_, i) => `omake-natal-${String(i + 1).padStart(3, "0")}.jpg`)
   },
   {
     nome: "ALL-K PARTY: LEVEL UP",
