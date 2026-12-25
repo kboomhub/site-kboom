@@ -52,10 +52,10 @@ const ALBUNS = [
     creditos: "Andressa, Kai e Gabi",
     data: "Dez 2026",
     pasta: "fotos/omake-natal",
-    capa: 198,
+    capa: 268,
     ajuste_capa: "contain",
     ajuste: "contain", cor: "#c32337",
-    fotos: Array.from({ length: 311 }, (_, i) => `omake-natal-${String(i + 1).padStart(3, "0")}.jpg`)
+    fotos: Array.from({ length: 345 }, (_, i) => `omake-natal-${String(i + 1).padStart(3, "0")}.jpg`)
   },
   {
     nome: "ALL-K PARTY: LEVEL UP",
@@ -74,7 +74,7 @@ const ALBUNS = [
     pasta: "fotos/kpopween",
     capa: 68,
     ajuste_capa: "contain",
-    ajuste: "contain", cor: "#c32337",
+    ajuste: "contain", cor: "#1b1921",
     fotos: Array.from({ length: 92 }, (_, i) => `kpopween (${i + 1}).jpg`)
   },
   {
